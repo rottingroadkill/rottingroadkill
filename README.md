@@ -11,7 +11,7 @@
 
 .  .  .
 
- redoing this very soon ^_^
+ redoing this very soon
 
 .  .  .
 
