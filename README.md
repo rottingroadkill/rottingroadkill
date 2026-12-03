@@ -8,17 +8,10 @@
 
  <div align="center"> <img width="400" height="209" alt="tumblr_a6ed554c3e9adee78183788a87822481_1986e4cf_400" src="https://github.com/user-attachments/assets/2b38d070-447a-4d4c-a264-061c639ed2d6" />
   
-$\color{#898462}{“‎ dragging‎ your‎ feet‎ in‎ the‎ face‎ of‎ creation.‎ ”}$
 
 .  .  .
 
- i hide + block freely.
-
-please do not copy or take any inspo off my skins (◞‸ ◟)💧 i will jump your ass.
-
-i'm usually offtab or afk doing things. send me a whisper if you need anything. i do have very bad social anxiety to the point i can't hold up conversations or interact w people. please understand and be patient with me. i apologize if that's something you don't like in a person.
-
-i can be found on both 18+ or safe servers. usually wondering around or at the bakery. maybe sitting around spawn or elsewhere.
+ redoing this very soon ^_^
 
 .  .  .
 
