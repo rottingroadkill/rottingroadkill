@@ -3,7 +3,7 @@
  <p align="center"
 <a
 
-   ![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=560319&label=strays&style=plastic)
+   ![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=000000&label=strays&style=plastic)
 
 <p align="center"
 
