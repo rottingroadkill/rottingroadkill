@@ -2,7 +2,7 @@
 <p align= "center"
     <a
 
-![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=c0c0c0&label=strays&style=plastic)
+![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=454d32&label=strays&style=plastic)
 
 <div align="center"> <img width="498" height="281" alt="jay-merrick-tim-wright" src="https://github.com/user-attachments/assets/082b1f27-9ce2-4faa-ab5e-271773284f37" />
 
