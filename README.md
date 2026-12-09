@@ -4,7 +4,7 @@
 
 ![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=353839&label=strays&style=plastic)
 
-<div align="center"> <img width="498" height="281" alt="jay-merrick-tim-wright" src="https://github.com/user-attachments/assets/082b1f27-9ce2-4faa-ab5e-271773284f37" />
+<div align="center"> <img width="250" height="250" alt="tumblr_8badd9745f3e54ba8d36b0e0b73e7433_08f3d836_250" src="https://github.com/user-attachments/assets/f1bee6ab-6d89-412d-b32a-56e73e586303" />
 
 <p align= "center"
     <a
