@@ -1,6 +1,5 @@
 
-
-   ![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=c0c0c0&label=strays&style=plastic)
+⠀⠀⠀⠀⠀⠀⠀⠀![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=c0c0c0&label=strays&style=plastic)
 
 <img width="260" height="190" alt="image" src="https://github.com/user-attachments/assets/271255ae-5690-4d7d-84d5-20497398ab4e" />
 
