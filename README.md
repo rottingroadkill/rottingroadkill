@@ -10,6 +10,7 @@ $${\color{#353839} “ i \space wanna \space stay \space with \space you \space 
 
 ${\color{#353839}he/they}$ 
 
+
 __________
 
 
@@ -22,5 +23,8 @@ __________
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uq2wseksmdc09mlrxminukrli&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=353839&bar_color_cover=false">
   </a>
+
+    
+__________
 </p>
 
