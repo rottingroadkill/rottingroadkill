@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uq2wseksmdc09mlrxminukrli&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=333333&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uq2wseksmdc09mlrxminukrli&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=232323&bar_color_cover=false">
   </a>
 </p>
 
