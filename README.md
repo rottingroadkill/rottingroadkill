@@ -23,7 +23,9 @@ __________
 
 <img width="99" height="56" alt="tumblr_ab066224b23f938fc240c2895a0cd107_b8c586a1_100" src="https://github.com/user-attachments/assets/3407fac4-dd36-4235-b6de-c94dfe9ef0d8" /> <img width="99" height="56" alt="tumblr_873aab62a2969c74cdd7addc24879c2e_a675fc6b_100" src="https://github.com/user-attachments/assets/f1f8cf81-9c04-4e90-ab8d-92798a57387c" /> <img width="99" height="56" alt="tumblr_9242c71968748480f77c4c01c1da4828_3cced635_100" src="https://github.com/user-attachments/assets/c2efde7e-ba6b-4364-b764-24207f7e1135" />
 
- ⠀
+ 
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/c5223831-0490-44b2-b7b4-61380b6c17a6" />
+
  
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
