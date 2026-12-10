@@ -10,7 +10,7 @@ $${\color{#353839} “ i \space wanna \space stay \space with \space you \space 
 
  ⠀
  
-${\color{#353839}he/they \space ⸝⸝}$⠀⠀
+⠀⠀he/they⠀⠀⸝⸝⠀⠀
 
  ⠀
 
