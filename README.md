@@ -4,6 +4,8 @@
 
 ![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=353839&label=strays&style=plastic)
 
+$${\color{#353839} “ i \space wanna \space stay \space with \space you \space for \space a \space long \space time \space ”}$$
+
 <div align="center"> <img width="250" height="250" alt="tumblr_8badd9745f3e54ba8d36b0e0b73e7433_08f3d836_250" src="https://github.com/user-attachments/assets/f1bee6ab-6d89-412d-b32a-56e73e586303" />
 
 
@@ -16,7 +18,7 @@ __________
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uq2wseksmdc09mlrxminukrli&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=232323&bar_color_cover=false">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uq2wseksmdc09mlrxminukrli&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=353839&bar_color_cover=false">
   </a>
 </p>
 
