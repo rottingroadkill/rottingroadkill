@@ -37,6 +37,7 @@ __________
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uq2wseksmdc09mlrxminukrli&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=353839&bar_color_cover=false">
   </a>
 
-    
+ ⠀
+ 
 __________
 </p>
