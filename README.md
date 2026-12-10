@@ -6,9 +6,15 @@
 
 <div align="center"> <img width="250" height="250" alt="tumblr_8badd9745f3e54ba8d36b0e0b73e7433_08f3d836_250" src="https://github.com/user-attachments/assets/f1bee6ab-6d89-412d-b32a-56e73e586303" />
 
-<p align= "center"
-    <a
-<a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uq2wseksmdc09mlrxminukrli&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=343434&bar_color_cover=false">
+<img width="99" height="56" alt="tumblr_5f801783afd5576091b55f06ab00b3d7_3892975e_100" src="https://github.com/user-attachments/assets/ab2a70ce-9017-41ef-9dd4-5560a4fa5a36" /> <img width="99" height="56" alt="tumblr_0ae6037d2161e859d61f530efe3e7adf_7804d431_100" src="https://github.com/user-attachments/assets/97b44193-9737-4a6b-9e92-94548ad7c5ec" />
+
+<img width="99" height="56" alt="tumblr_ab066224b23f938fc240c2895a0cd107_b8c586a1_100" src="https://github.com/user-attachments/assets/3407fac4-dd36-4235-b6de-c94dfe9ef0d8" />
+<img width="99" height="56" alt="tumblr_873aab62a2969c74cdd7addc24879c2e_a675fc6b_100" src="https://github.com/user-attachments/assets/f1f8cf81-9c04-4e90-ab8d-92798a57387c" />
+<img width="99" height="56" alt="tumblr_9242c71968748480f77c4c01c1da4828_3cced635_100" src="https://github.com/user-attachments/assets/c2efde7e-ba6b-4364-b764-24207f7e1135" />
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uq2wseksmdc09mlrxminukrli&cover_image=true&theme=novatorem&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=333333&bar_color_cover=false">
   </a>
 </p>
+
