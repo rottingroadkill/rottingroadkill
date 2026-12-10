@@ -8,6 +8,7 @@ $${\color{#353839} “ i \space wanna \space stay \space with \space you \space 
 
 <div align="center"> <img width="250" height="250" alt="tumblr_8badd9745f3e54ba8d36b0e0b73e7433_08f3d836_250" src="https://github.com/user-attachments/assets/f1bee6ab-6d89-412d-b32a-56e73e586303" />
 
+${\color{#353839}he/they}$
 
 __________
 
