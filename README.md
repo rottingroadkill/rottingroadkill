@@ -30,6 +30,8 @@ __________
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/e832bc1e-e5b5-497d-abd8-a557ede3945f" />
 
  ⠀
+
+i will not interact first, sorry. unless i've worked up enough courage to speak to you first or something.
  
 i alternate between the 18+ and safe server. mostly sitting w my friend anywhere on the map.
 
