@@ -2,7 +2,7 @@
 <p align= "center"
     <a
 
-![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=353839&label=strays&style=plastic)
+![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=353839&label=⠀stray⠀cats⠀&style=plastic)
 
 $${\color{#353839} “ \space i \space wanna \space stay \space with \space you \space for \space a \space long \space time \space ”}$$
 
