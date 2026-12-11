@@ -32,7 +32,7 @@ __________
  ⠀
 
 i will not interact first, sorry. unless i've worked up enough courage to speak to you first or something.
- 
+
 i alternate between the 18+ and safe server. mostly sitting w my friend anywhere on the map.
 
 im occasionally afk, offtab, and or making skins on my phone. so replies will most likely be slow or late.
