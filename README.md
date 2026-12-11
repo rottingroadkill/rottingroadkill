@@ -11,7 +11,7 @@ $${\color{#353839} “ \space i \space wanna \space stay \space with \space you 
 ⠀sam __or__ simon
 
 
-⠀**he / they**⠀⠀<img width="20" height="20" alt="tumblr_b70b2bb1bc87855cc69cbe978be9006b_e8717c9d_75" src="https://github.com/user-attachments/assets/c69b593c-558b-4b00-af37-4720e33dc187" />⠀⠀under 16 dni
+⠀⠀**he / they**⠀⠀<img width="20" height="20" alt="tumblr_b70b2bb1bc87855cc69cbe978be9006b_e8717c9d_75" src="https://github.com/user-attachments/assets/c69b593c-558b-4b00-af37-4720e33dc187" />⠀⠀under 16 dni
 
 ⠀i really love book simon
 
