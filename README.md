@@ -31,7 +31,11 @@ __________
 
  ⠀
  
-still working on this yo
+i alternate between the 18+ and safe server. mostly sitting w my friend anywhere on the map.
+
+im occasionally afk, offtab, and or making skins on my phone. so replies will most likely be slow or late.
+
+do not copy or cover my skins, thanks. i don't mind inspo just no taking heavy inspo. it's all i ask, but i can't stop anyone from doing any of that.
 
  ⠀
 
