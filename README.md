@@ -1,8 +1,4 @@
 
-<p align= "center"
-    <a
-
-![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=353839&label=⠀stray⠀cats⠀&style=plastic)
 
 $${\color{#353839} “ \space i \space wanna \space stay \space with \space you \space for \space a \space long \space time \space ”}$$
 
@@ -16,6 +12,12 @@ $${\color{#353839} “ \space i \space wanna \space stay \space with \space you 
 ⠀**he / they**⠀⠀<img width="20" height="20" alt="tumblr_b70b2bb1bc87855cc69cbe978be9006b_e8717c9d_75" src="https://github.com/user-attachments/assets/c69b593c-558b-4b00-af37-4720e33dc187" />⠀⠀under 16 dni
 
 ⠀⠀i really love book simon
+
+ ⠀
+<p align= "center"
+    <a
+
+![Profile View counter](https://komarev.com/ghpvc/?username=rottingroadkill&color=353839&label=⠀stray⠀cats⠀&style=plastic)
 
  ⠀
 
