@@ -33,11 +33,13 @@ __________
 
 i will not interact first, sorry. unless i've worked up enough courage to speak to you first or something.
 
-i alternate between the 18+ and safe server. mostly sitting w my friend anywhere on the map.
+i alternate between the 18+ and safe server. mostly sitting w my friend anywhere on the map or by myself.
 
 im occasionally afk, offtab, and or making skins on my phone. so replies will most likely be slow or late.
 
 do not copy or cover my skins, thanks. i don't mind inspo just no taking heavy inspo. it's all i ask, but i can't stop anyone from doing any of that.
+
+i'd appreciate if people would stop trying to insert themselves into conversations that clearly don't involve them. if i'm using pub chat to talk to my friend and you try inserting yourself in the conversation too, i'm going to straight up ignore you. this also goes for asking stupid fucking questions. i do not care. if you have anything important to send me or ask, you can always send it to me through my strawpage. i would GLADLY answer.
 
  ⠀
 
